@@ -1,1 +1,1 @@
-DM-Bot<br>Обратная связь: dm.bot.adm@gmail.com
+DM-Bot<br>email: dm.bot.adm@gmail.com
